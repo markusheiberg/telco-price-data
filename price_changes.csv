@@ -1,4 +1,13 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2026-12-01,20261201T060017Z,SE,SEK,Tre,consumer,mobile,Obegränsad surf,modified,monthly_price_nok,299.0,429.0,130.0,no
+2026-12-01,20261201T060017Z,SE,SEK,Tre,consumer,mobile,Obegränsad surf,modified,binding_months,0,24,24,no
+2026-12-01,20261201T060017Z,SE,SEK,Tre,consumer,mobile,6 GB,modified,monthly_price_nok,199.0,229.0,30.0,no
+2026-12-01,20261201T060017Z,SE,SEK,Tre,consumer,mobile,6 GB,modified,binding_months,0,24,24,no
+2026-12-01,20261201T060017Z,SE,SEK,Tre,consumer,mobile,50 GB,removed,monthly_price_nok,249.0,,,no
+2026-12-01,20261201T060017Z,SE,SEK,Tre,consumer,mobile,25 GB,added,monthly_price_nok,,329.0,,no
+2026-12-01,20261201T060017Z,SE,SEK,Tele2,consumer,mobile,Obegränsad Max,modified,campaign_price_nok,349.0,429.0,80.0,yes
+2026-12-01,20261201T060017Z,SE,SEK,Tele2,consumer,mobile,Obegränsad,modified,campaign_price_nok,299.0,379.0,80.0,yes
+2026-12-01,20261201T060017Z,SE,SEK,Tele2,consumer,mobile,15 GB,modified,campaign_price_nok,199.0,249.0,50.0,yes
 2026-11-24,20261124T060057Z,SE,SEK,Vimla,consumer,mobile,5 GB,modified,campaign_months,3,4,1,yes
 2026-11-24,20261124T060057Z,SE,SEK,Vimla,consumer,mobile,25 GB,modified,campaign_months,3,4,1,yes
 2026-11-24,20261124T060057Z,SE,SEK,Vimla,consumer,mobile,15 GB,modified,campaign_months,3,4,1,yes
