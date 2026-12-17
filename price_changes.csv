@@ -1,4 +1,7 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2026-12-17,20261217T060011Z,SE,SEK,Tre,consumer,mobile,Obegränsad surf,modified,binding_months,24,0,-24,no
+2026-12-17,20261217T060011Z,SE,SEK,Tre,consumer,mobile,6 GB,modified,binding_months,24,0,-24,no
+2026-12-17,20261217T060011Z,SE,SEK,Tre,consumer,mobile,25 GB,modified,binding_months,24,0,-24,no
 2026-12-11,20261211T060008Z,NO,NOK,Talkmore,consumer,mobile,"Prøv oss for 99,–/mnd",added,monthly_price_nok,,99.0,,no
 2026-12-02,20261202T060011Z,SE,SEK,Vimla,consumer,mobile,5 GB,modified,campaign_price_nok,20.0,10.0,-10.0,yes
 2026-12-02,20261202T060011Z,SE,SEK,Vimla,consumer,mobile,5 GB,modified,campaign_months,4,3,-1,yes
