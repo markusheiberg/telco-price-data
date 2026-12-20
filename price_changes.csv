@@ -1,4 +1,28 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Netflix, HBO Max, Disney+",modified,campaign_price_nok,,599.0,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Netflix, HBO Max, Disney+",modified,campaign_months,,12,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Netflix, HBO Max, Disney+",modified,binding_months,0,24,24,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Netflix,modified,campaign_price_nok,,469.0,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Netflix,modified,campaign_months,,12,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Netflix,modified,binding_months,0,24,24,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus,modified,campaign_price_nok,,469.0,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus,modified,campaign_months,,12,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus,modified,binding_months,0,24,24,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad,modified,campaign_price_nok,,449.0,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad,modified,campaign_months,,12,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,Obegränsad,modified,binding_months,0,24,24,no
+2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Mobil Rörlig 0,2",removed,monthly_price_nok,129.0,,,no
+2026-12-20,20261220T060018Z,SE,SEK,Telenor,consumer,mobile,Obegränsat Plus,modified,campaign_price_nok,469.0,429.0,-40.0,yes
+2026-12-20,20261220T060018Z,SE,SEK,Telenor,consumer,mobile,Obegränsat,modified,campaign_price_nok,349.0,379.0,30.0,yes
+2026-12-20,20261220T060018Z,SE,SEK,Telenor,consumer,mobile,25 GB,modified,campaign_price_nok,329.0,349.0,20.0,yes
+2026-12-20,20261220T060018Z,NO,NOK,ice,consumer,mobile,50 GB,removed,monthly_price_nok,299.0,,,no
+2026-12-20,20261220T060018Z,NO,NOK,Telenor,consumer,mobile,Sikre Mobil,added,monthly_price_nok,,599.0,,no
+2026-12-20,20261220T060018Z,NO,NOK,Talkmore,consumer,mobile,Ubegrenset Normal,modified,campaign_price_nok,,99.0,,yes
+2026-12-20,20261220T060018Z,NO,NOK,Talkmore,consumer,mobile,Ubegrenset Normal,modified,campaign_months,,2,,yes
+2026-12-20,20261220T060018Z,NO,NOK,Talkmore,consumer,mobile,"Prøv oss for 99,–/mnd",removed,monthly_price_nok,99.0,,,no
+2026-12-20,20261220T060018Z,NO,NOK,OneCall,consumer,mobile,God - 10 Mbit/s,removed,monthly_price_nok,10.0,,,no
+2026-12-20,20261220T060018Z,NO,NOK,OneCall,consumer,mobile,Fri Fart - Opptil 1000 Mbit/s,removed,monthly_price_nok,1000.0,,,no
+2026-12-20,20261220T060018Z,NO,NOK,OneCall,consumer,mobile,Bedre - 40 Mbit/s,removed,monthly_price_nok,40.0,,,no
 2026-12-17,20261217T060011Z,SE,SEK,Tre,consumer,mobile,Obegränsad surf,modified,binding_months,24,0,-24,no
 2026-12-17,20261217T060011Z,SE,SEK,Tre,consumer,mobile,6 GB,modified,binding_months,24,0,-24,no
 2026-12-17,20261217T060011Z,SE,SEK,Tre,consumer,mobile,25 GB,modified,binding_months,24,0,-24,no
