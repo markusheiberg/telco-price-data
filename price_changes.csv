@@ -1,4 +1,31 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Ungdom,added,monthly_price_nok,,449.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom Viaplay Film & Serier,added,monthly_price_nok,,549.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom TV4 Play,added,monthly_price_nok,,549.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Ungdom Netflix, HBO Max, Disney+",added,monthly_price_nok,,649.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom Netflix,added,monthly_price_nok,,579.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom HBO Max,added,monthly_price_nok,,559.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom Disney+,added,monthly_price_nok,,549.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom Amazon Prime,added,monthly_price_nok,,549.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom,added,monthly_price_nok,,519.0,,no
+2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,20 GB Ungdom,added,monthly_price_nok,,349.0,,no
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Ung 10 GB,modified,campaign_price_nok,,299.0,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Ung 10 GB,modified,campaign_months,,12,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Ung,modified,campaign_price_nok,,399.0,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Ung,modified,campaign_months,,12,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Start,modified,campaign_price_nok,449.0,499.0,50.0,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Start,modified,campaign_months,,12,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Max Pluss,modified,campaign_price_nok,699.0,749.0,50.0,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Max Pluss,modified,campaign_months,,12,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Max,modified,campaign_price_nok,599.0,649.0,50.0,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Max,modified,campaign_months,,12,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Basis,modified,campaign_price_nok,499.0,549.0,50.0,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X Basis,modified,campaign_months,,12,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Telia X + Viaplay Premium,modified,campaign_price_nok,1048.0,,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Junior 10 GB,modified,campaign_months,,6,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,Junior 1 GB,modified,campaign_months,,6,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,3 GB,modified,campaign_price_nok,269.0,,,yes
+2026-12-21,20261221T060014Z,NO,NOK,Telia,consumer,mobile,15 GB,modified,campaign_price_nok,369.0,,,yes
 2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Netflix, HBO Max, Disney+",modified,campaign_price_nok,,599.0,,no
 2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Netflix, HBO Max, Disney+",modified,campaign_months,,12,,no
 2026-12-20,20261220T060018Z,SE,SEK,Telia,consumer,mobile,"Obegränsad Plus Netflix, HBO Max, Disney+",modified,binding_months,0,24,24,no
