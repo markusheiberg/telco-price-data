@@ -1,4 +1,6 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2026-12-23,20261223T060010Z,SE,SEK,Tele2,consumer,mobile,Obegränsad Max,modified,campaign_price_nok,429.0,399.0,-30.0,yes
+2026-12-23,20261223T060010Z,SE,SEK,Tele2,consumer,mobile,Obegränsad,modified,campaign_price_nok,379.0,349.0,-30.0,yes
 2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Ungdom,added,monthly_price_nok,,449.0,,no
 2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom Viaplay Film & Serier,added,monthly_price_nok,,549.0,,no
 2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom TV4 Play,added,monthly_price_nok,,549.0,,no
