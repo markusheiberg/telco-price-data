@@ -1,4 +1,30 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Max + TV,added,monthly_price_nok,,1588.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Hytte 50 + TV,added,monthly_price_nok,,1037.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Hytte 50,added,monthly_price_nok,,638.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Hytte 25 + TV,added,monthly_price_nok,,1007.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Hytte 25,added,monthly_price_nok,,608.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Hytte 100 + TV,added,monthly_price_nok,,1057.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd Hytte 100,added,monthly_price_nok,,658.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 500,added,monthly_price_nok,,1148.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 50 + TV,added,monthly_price_nok,,1197.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 50,added,monthly_price_nok,,798.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 250,added,monthly_price_nok,,948.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 25 + TV,added,monthly_price_nok,,1137.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 25,added,monthly_price_nok,,738.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 100 + TV,added,monthly_price_nok,,1247.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telia,consumer,fwa,Trådløst Bredbånd 100,added,monthly_price_nok,,848.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd Hytte 30,added,monthly_price_nok,,669.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd Hytte 100,added,monthly_price_nok,,699.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd Hytte 10,added,monthly_price_nok,,599.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 500 + TV,added,monthly_price_nok,,2097.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 500,added,monthly_price_nok,,1248.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 50 + TV,added,monthly_price_nok,,1747.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 50,added,monthly_price_nok,,898.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 250 + TV,added,monthly_price_nok,,1947.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 250,added,monthly_price_nok,,1098.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 100 + TV,added,monthly_price_nok,,1847.0,,no
+2026-12-30,20261230T060012Z,NO,NOK,Telenor,consumer,fwa,Trådløst Bredbånd 100,added,monthly_price_nok,,998.0,,no
 2026-12-23,20261223T060010Z,SE,SEK,Tele2,consumer,mobile,Obegränsad Max,modified,campaign_price_nok,429.0,399.0,-30.0,yes
 2026-12-23,20261223T060010Z,SE,SEK,Tele2,consumer,mobile,Obegränsad,modified,campaign_price_nok,379.0,349.0,-30.0,yes
 2026-12-21,20261221T060014Z,SE,SEK,Telia,consumer,mobile,Obegränsad Ungdom,added,monthly_price_nok,,449.0,,no
