@@ -22,7 +22,9 @@ this repo only receives the generated files and is overwritten daily.
   time-limited offer price when one was visible; empty means no campaign.
 - **`vat_included`**: consumer prices include VAT; business prices are ex-VAT.
 - **`price_changes.csv`**: filter `is_campaign=no` for genuine base-price and lineup moves; `yes` is
-  promo churn. `kind` is `added`, `removed`, `modified` or `replaced`.
+  promo churn. `kind` is `added`, `removed`, `modified` or `replaced`. Most rows hold numbers in `old` and
+  `new`; rows with `field=features_text` hold campaign wording instead (offers, hardware terms, end dates),
+  showing only the parts that changed. One offer usually gives one row per plan.
 - **`scraped_at`** older than the newest run in `latest_prices.csv` means that operator's scrape failed
   and the row was carried forward — the price may be stale.
 - Coverage of the Norway backfill is uneven: Telia Jun 2025 →, Telenor list prices only (~8 captures),
