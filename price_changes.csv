@@ -1,4 +1,21 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2027-01-01,20270101T060015Z,NO,NOK,OneCall,consumer,mobile,100 GB,modified,features_text,"Gigatilbud (t.o.m 19.01.27); Kampanjen gjelder
+t.o.m 19.01.27","Gigatilbud (t.o.m 31.01.27); Kampanjen gjelder
+t.o.m 31.01.27",,yes
+2027-01-01,20270101T060015Z,FI,EUR,Starlink,consumer,broadband,Roam - Unlimited,modified,features_text,Promo: From €119.50 · typically €239 · Offer ends December 31,,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Starlink,consumer,broadband,Roam - 100GB,modified,features_text,Promo: From €119.50 · typically €239 · Offer ends December 31,,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Starlink,consumer,broadband,Residential - Max,modified,features_text,Promo: From €119.50 · typically €239 · Offer ends December 31,,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Starlink,consumer,broadband,Residential - 200 Mbps,modified,features_text,Promo: From €119.50 · typically €239 · Offer ends December 31,,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Starlink,consumer,broadband,Residential - 100 Mbps,modified,features_text,Promo: From €119.50 · typically €239 · Offer ends December 31,,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Giga Mobiili,consumer,mobile,Pikkujärki,modified,features_text,40 Gt EU-dataa / kk,50 Gt EU-dataa / kk,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Giga Mobiili,consumer,mobile,Perusjärki,modified,features_text,40 Gt EU-dataa / kk,50 Gt EU-dataa / kk,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Giga Mobiili,consumer,mobile,Huippujärki,modified,features_text,60 Gt EU-dataa / kk,70 Gt EU-dataa / kk,,yes
+2027-01-01,20270101T060015Z,FI,EUR,Giga Mobiili,consumer,mobile,Arkijärki,modified,features_text,60 Gt EU-dataa / kk,70 Gt EU-dataa / kk,,yes
+2027-01-01,20270101T060015Z,DK,DKK,Starlink,consumer,broadband,Roam - Unlimited,modified,features_text,"Promo: From DKK 929.50 · typically DKK 1,859 · Offer ends December 31",,,yes
+2027-01-01,20270101T060015Z,DK,DKK,Starlink,consumer,broadband,Roam - 100GB,modified,features_text,"Promo: From DKK 929.50 · typically DKK 1,859 · Offer ends December 31",,,yes
+2027-01-01,20270101T060015Z,DK,DKK,Starlink,consumer,broadband,Residential - Max,modified,features_text,"Promo: From DKK 929.50 · typically DKK 1,859 · Offer ends December 31",,,yes
+2027-01-01,20270101T060015Z,DK,DKK,Starlink,consumer,broadband,Residential - 200 Mbps,modified,features_text,"Promo: From DKK 929.50 · typically DKK 1,859 · Offer ends December 31",,,yes
+2027-01-01,20270101T060015Z,DK,DKK,Starlink,consumer,broadband,Residential - 100 Mbps,modified,features_text,"Promo: From DKK 929.50 · typically DKK 1,859 · Offer ends December 31",,,yes
 2026-12-31,20261231T060013Z,SE,SEK,Telia,consumer,mobile,Obegränsad Ungdom,modified,features_text,Julerbjudande,Kampanj,,yes
 2026-12-31,20261231T060013Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom Viaplay Film & Serier,modified,features_text,Julerbjudande,Streaming på köpet,,yes
 2026-12-31,20261231T060013Z,SE,SEK,Telia,consumer,mobile,Obegränsad Plus Ungdom TV4 Play,modified,features_text,Julerbjudande,Streaming på köpet,,yes
