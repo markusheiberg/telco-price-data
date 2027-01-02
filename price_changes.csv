@@ -1,4 +1,17 @@
 changed_on,run_id,country,currency,brand,segment_type,product_type,plan_name,kind,field,old,new,delta,is_campaign
+2027-01-02,20270102T060009Z,SE,SEK,Starlink,consumer,broadband,Roam - Unlimited,modified,features_text,"Promo: 1,307.50 kr Mini · vanligtvis 2615 kr · Erbjudandet slutar 31 december",,,yes
+2027-01-02,20270102T060009Z,SE,SEK,Starlink,consumer,broadband,Roam - 100GB,modified,features_text,"Promo: 1,307.50 kr Mini · vanligtvis 2615 kr · Erbjudandet slutar 31 december",,,yes
+2027-01-02,20270102T060009Z,SE,SEK,Starlink,consumer,broadband,Residential - Max,modified,features_text,"Promo: 1,307.50 kr Mini · vanligtvis 2615 kr · Erbjudandet slutar 31 december",,,yes
+2027-01-02,20270102T060009Z,SE,SEK,Starlink,consumer,broadband,Residential - 200 Mbps,modified,features_text,"Promo: 1,307.50 kr Mini · vanligtvis 2615 kr · Erbjudandet slutar 31 december",,,yes
+2027-01-02,20270102T060009Z,SE,SEK,Starlink,consumer,broadband,Residential - 100 Mbps,modified,features_text,"Promo: 1,307.50 kr Mini · vanligtvis 2615 kr · Erbjudandet slutar 31 december",,,yes
+2027-01-02,20270102T060009Z,NO,NOK,Starlink,consumer,broadband,Roam - Unlimited,modified,features_text,"Promo: 1,998.50 kr Mini · Vanligvis 2,855 kr · Tilbudet avsluttes 31. desember",,,yes
+2027-01-02,20270102T060009Z,NO,NOK,Starlink,consumer,broadband,Roam - 100GB,modified,features_text,"Promo: 1,998.50 kr Mini · Vanligvis 2,855 kr · Tilbudet avsluttes 31. desember",,,yes
+2027-01-02,20270102T060009Z,NO,NOK,Starlink,consumer,broadband,Residential - Max,modified,features_text,"Promo: 1,998.50 kr Mini · Vanligvis 2,855 kr · Tilbudet avsluttes 31. desember",,,yes
+2027-01-02,20270102T060009Z,NO,NOK,Starlink,consumer,broadband,Residential - 200 Mbps,modified,features_text,"Promo: 1,998.50 kr Mini · Vanligvis 2,855 kr · Tilbudet avsluttes 31. desember",,,yes
+2027-01-02,20270102T060009Z,NO,NOK,Starlink,consumer,broadband,Residential - 100 Mbps,modified,features_text,"Promo: 1,998.50 kr Mini · Vanligvis 2,855 kr · Tilbudet avsluttes 31. desember",,,yes
+2027-01-02,20270102T060009Z,NO,NOK,OneCall,consumer,mobile,100 GB,modified,features_text,"Gigatilbud (t.o.m 31.01.27); Kampanjen gjelder
+t.o.m 31.01.27","Gigatilbud (t.o.m 19.01.27); Kampanjen gjelder
+t.o.m 19.01.27",,yes
 2027-01-01,20270101T060015Z,NO,NOK,OneCall,consumer,mobile,100 GB,modified,features_text,"Gigatilbud (t.o.m 19.01.27); Kampanjen gjelder
 t.o.m 19.01.27","Gigatilbud (t.o.m 31.01.27); Kampanjen gjelder
 t.o.m 31.01.27",,yes
